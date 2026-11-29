@@ -4,7 +4,9 @@ A Tinkerkit Braccio robotic arm controlled wirelessly with a joystick shield. Th
 
 <!-- VIDEO PLACEHOLDER: drag the .mp4 into the GitHub README editor and paste the generated link here -->
 
-[Demo video](https://youtu.be/SsF9PYF7wmU?si=mi13qGpdg2bXiItm)
+### [Demo video](https://youtu.be/SsF9PYF7wmU?si=mi13qGpdg2bXiItm)
+
+https://github.com/user-attachments/assets/19c7b427-b88e-4f5f-9663-7f37d7053773
 
 ## How it works
 
