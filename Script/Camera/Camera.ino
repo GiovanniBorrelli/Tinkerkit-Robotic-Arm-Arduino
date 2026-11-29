@@ -6,12 +6,13 @@
 // ===================
 #define CAMERA_MODEL_AI_THINKER // Has PSRAM
 #include "camera_pins.h"
+#include "secrets.h"
 
 // ===========================
 // Enter your WiFi credentials
 // ===========================
-const char* ssid = "WiFi-LabIoT";
-const char* password = "s1jzsjkw5b";
+const char* ssid = SECRET_WIFI_SSID;  // set in secrets.h
+const char* password = SECRET_WIFI_PASS;  // set in secrets.h
 
 // Set the static IP address
 IPAddress staticIP(192, 168, 1, 200);

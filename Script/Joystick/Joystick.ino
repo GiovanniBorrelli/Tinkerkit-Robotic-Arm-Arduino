@@ -2,14 +2,15 @@
 #include <WiFiNINA.h>
 #include <PubSubClient.h>
 #include <WiFi.h>
+#include "secrets.h"
 
 // Inserisci le informazioni della tua rete
 // Inserisci le informazioni della tua rete
-char ssid[] = "WiFi-LabIoT";  // il tuo network SSID (nome)
-char pass[] = "s1jzsjkw5b";   // la tua password di rete
+char ssid[] = SECRET_WIFI_SSID;  // set in secrets.h
+char pass[] = SECRET_WIFI_PASS;  // set in secrets.h
 
 // Indirizzo IP e porta del server MQTT
-const char* mqtt_server = "192.168.1.21";
+const char* mqtt_server = SECRET_MQTT_SERVER;  // set in secrets.h
 
 // Definisci i pin per il joystick e i pulsanti
 const int joystickPinX = A0;

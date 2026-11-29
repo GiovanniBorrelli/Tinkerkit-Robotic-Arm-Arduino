@@ -3,6 +3,7 @@
 #include <PubSubClient.h>
 #include <Servo.h>
 #include <Braccio.h>
+#include "secrets.h"
 #define TRESHOLD 30
 Servo base;
 Servo shoulder;
@@ -16,11 +17,11 @@ int m6 = 0;
 
 float positions[6]={m1,m2,m3,m4,m5,m6};
 // Inserisci le informazioni della tua rete
-char ssid[] = "WiFi-LabIoT";  // il tuo network SSID (nome)
-char pass[] = "s1jzsjkw5b";   // la tua password di rete
+char ssid[] = SECRET_WIFI_SSID;  // set in secrets.h
+char pass[] = SECRET_WIFI_PASS;  // set in secrets.h
 
 // Indirizzo IP e porta del server MQTT
-const char* mqtt_server = "192.168.1.21";
+const char* mqtt_server = SECRET_MQTT_SERVER;  // set in secrets.h
 
 WiFiClient espClient;
 PubSubClient client(espClient);
